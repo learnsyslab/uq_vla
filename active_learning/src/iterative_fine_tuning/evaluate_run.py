@@ -910,6 +910,7 @@ def _discover_available_work(
                 expected_eval_device=expected_eval_device,
                 use_async_envs=use_async_envs,
                 skip_existing=args.skip_existing,
+                rollouts_per_seed=args.rollouts_per_seed,
             )
 
     return run_state, discovered_new_work
